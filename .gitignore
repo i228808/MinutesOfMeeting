@@ -1,7 +1,6 @@
 node_modules
 .venv
 __pycache__
-.env
 extension.crx
 extension.pem
 RAG_DATA
@@ -9,3 +8,4 @@ rag.md
 chunks.jsonl
 report.log
 report.tex
+config.bat
